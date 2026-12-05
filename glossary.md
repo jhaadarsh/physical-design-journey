@@ -1,0 +1,21 @@
+# Glossary
+
+| Term | Meaning | Day |
+|---|---|---|
+| Die shot | Photo of the bare silicon inside a chip, packaging removed | 1 |
+| Transistor | Tiny switch: on = 1, off = 0 | 1 |
+| Logic | Switches wired together to make decisions | 1 |
+| Cell | Small block of transistors that does one job (a "building") | 1 |
+| Wire | Metal connection between cells, on stacked layers (a "road") | 1 |
+| Power network | Grid that carries power (VDD) and ground (VSS) to every cell | 1 |
+| Clock | Signal that keeps every cell in sync | 1 |
+| Design rules | Factory's minimum widths and spacings for shapes | 1 |
+| RTL | Register Transfer Level: code describing data moving between registers each clock tick | 1 |
+| Register | Small storage made of flip-flops, holds a value until the next tick | 1 |
+| Synthesis | Turns RTL into a netlist of real cells | 1 |
+| Netlist | List of cells and how they connect | 1 |
+| Physical design | Turning the netlist into a real layout: place, route, fix timing | 1 |
+| Signoff | Final checks before tapeout | 1 |
+| Tapeout | Sending the final layout to the factory | 1 |
+| GDSII | The final layout file format | 1 |
+| Fab | The factory that prints chips on silicon | 1 |
