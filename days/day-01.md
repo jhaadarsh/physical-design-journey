@@ -41,6 +41,17 @@ always @(posedge clk)
 - RTL says *what* the chip does. Synthesis turns it into real cells (the netlist). Physical design decides *where* those cells go on silicon.
 - Physical designers don't usually write RTL, but they need to be able to read it.
 
+## GDSII
+- The final file of a chip design: an exact drawing of every shape that will be printed on the silicon.
+- Only shapes (rectangles and polygons with nanometre coordinates), sorted into layers: metal 1, metal 2, transistor gates, and so on.
+- The fab turns each layer into a photomask, a stencil used to print that layer onto the silicon.
+- Netlist = list of cells and connections. GDSII = the final blueprint.
+- GDS stands for Graphic Design System, a format from the 1970s. "Tapeout" comes from files once being shipped on magnetic tape.
+
+## Physical design: input and output
+- In: the netlist from synthesis (cells and connections, no positions yet)
+- Out: the layout, saved as a GDSII file
+
 ## Words learned
 Die shot · transistor · logic · cell · wire · power network · clock · design rules · RTL · register · synthesis · netlist · physical design · signoff · tapeout · GDSII · fab
 
