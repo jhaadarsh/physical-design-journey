@@ -19,3 +19,14 @@
 | Tapeout | Sending the final layout to the factory | 1 |
 | GDSII | The final layout file format | 1 |
 | Fab | The factory that prints chips on silicon | 1 |
+| Bit | One binary value, 0 or 1 | 2 |
+| Binary | Number system with only 0 and 1 | 2 |
+| Byte | 8 bits (256 values) | 2 |
+| Logic gate | Small circuit: bits in, one bit out | 2 |
+| NOT / AND / OR | Flip / both are 1 / at least one is 1 | 2 |
+| NAND / NOR | AND / OR followed by NOT | 2 |
+| XOR | 1 if the inputs differ | 2 |
+| Truth table | Table of every input combination and its output | 2 |
+| Universal gate | A gate (NAND) that can build any logic alone | 2 |
+| Half adder | XOR for sum, AND for carry: adds two bits | 2 |
+| Combinational logic | Output depends only on current inputs, no memory | 2 |

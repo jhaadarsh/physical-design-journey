@@ -19,4 +19,4 @@
 
 Alongside the main plan, a **market and industry track** of short weekend reads (data centers, CPUs vs SoCs, Nvidia, TSMC, defense chips).
 
-Progress: Day 1
+Progress: Day 2
